@@ -1,0 +1,20 @@
+# Секреты
+.env
+
+# База данных и бэкапы голосов
+*.db
+*.db-wal
+*.db-shm
+votes.json
+votes.json.bak
+state.json
+state.json.bak
+*.csv
+
+# Python и IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
